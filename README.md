@@ -92,7 +92,7 @@ Html Resume/
 <img src="./public/image.png" style='width: 500px' alt="Desktop View" />
 
 ## Hosted Link
-🌐 [Link]()
+🌐 [Link](https://subhajitb7.github.io/html-resume/)
 
 ## Contact
 
